@@ -50,6 +50,7 @@ My solutions for leet code problems
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/MichelJenishDev/LeetcodeProblems/tree/master/0014-longest-common-prefix) |
+| [0020-valid-parentheses](https://github.com/MichelJenishDev/LeetcodeProblems/tree/master/0020-valid-parentheses) |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/MichelJenishDev/LeetcodeProblems/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0125-valid-palindrome](https://github.com/MichelJenishDev/LeetcodeProblems/tree/master/0125-valid-palindrome) |
 | [0257-binary-tree-paths](https://github.com/MichelJenishDev/LeetcodeProblems/tree/master/0257-binary-tree-paths) |
@@ -138,6 +139,7 @@ My solutions for leet code problems
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/MichelJenishDev/LeetcodeProblems/tree/master/0020-valid-parentheses) |
 | [0094-binary-tree-inorder-traversal](https://github.com/MichelJenishDev/LeetcodeProblems/tree/master/0094-binary-tree-inorder-traversal) |
 | [0143-reorder-list](https://github.com/MichelJenishDev/LeetcodeProblems/tree/master/0143-reorder-list) |
 | [0144-binary-tree-preorder-traversal](https://github.com/MichelJenishDev/LeetcodeProblems/tree/master/0144-binary-tree-preorder-traversal) |
@@ -285,4 +287,8 @@ My solutions for leet code problems
 | [0045-jump-game-ii](https://github.com/MichelJenishDev/LeetcodeProblems/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/MichelJenishDev/LeetcodeProblems/tree/master/0055-jump-game) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/MichelJenishDev/LeetcodeProblems/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/MichelJenishDev/LeetcodeProblems/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
