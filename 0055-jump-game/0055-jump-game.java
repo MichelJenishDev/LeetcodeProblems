@@ -1,13 +1,11 @@
 class Solution {
     public boolean canJump(int[] nums) {
-        int n = nums.length-1;
-        if(n==0) return true;
-        int jump = nums[0];
-        if(jump == 0) return false;
-        for(int i=1;i<=jump;i++){
-             if(i+nums[i] >= n) return true;
-              jump = Math.max(jump,i+nums[i]);
+        int goal = nums.length -1;
+        for(int i = nums.length-2;i>=0;i--){
+             if( i + nums[i] >= goal ) {
+                 goal = i;
+             }
         }
-        return false;
+        return goal == 0;
     }
 }
