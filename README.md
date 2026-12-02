@@ -21,6 +21,7 @@ My solutions for leet code problems
 | [0169-majority-element](https://github.com/MichelJenishDev/LeetcodeProblems/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/MichelJenishDev/LeetcodeProblems/tree/master/0189-rotate-array) |
 | [0219-contains-duplicate-ii](https://github.com/MichelJenishDev/LeetcodeProblems/tree/master/0219-contains-duplicate-ii) |
+| [0274-h-index](https://github.com/MichelJenishDev/LeetcodeProblems/tree/master/0274-h-index) |
 | [0560-subarray-sum-equals-k](https://github.com/MichelJenishDev/LeetcodeProblems/tree/master/0560-subarray-sum-equals-k) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/MichelJenishDev/LeetcodeProblems/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1652-defuse-the-bomb](https://github.com/MichelJenishDev/LeetcodeProblems/tree/master/1652-defuse-the-bomb) |
@@ -66,11 +67,13 @@ My solutions for leet code problems
 | [0147-insertion-sort-list](https://github.com/MichelJenishDev/LeetcodeProblems/tree/master/0147-insertion-sort-list) |
 | [0148-sort-list](https://github.com/MichelJenishDev/LeetcodeProblems/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/MichelJenishDev/LeetcodeProblems/tree/master/0169-majority-element) |
+| [0274-h-index](https://github.com/MichelJenishDev/LeetcodeProblems/tree/master/0274-h-index) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/MichelJenishDev/LeetcodeProblems/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Counting Sort
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/MichelJenishDev/LeetcodeProblems/tree/master/0169-majority-element) |
+| [0274-h-index](https://github.com/MichelJenishDev/LeetcodeProblems/tree/master/0274-h-index) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/MichelJenishDev/LeetcodeProblems/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Prefix Sum
 |  |
