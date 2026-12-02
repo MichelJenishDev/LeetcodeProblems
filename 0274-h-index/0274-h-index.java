@@ -1,17 +1,19 @@
 class Solution {
     public int hIndex(int[] citations) {
-        //TRY MY OWN O(N^2) APPROACH
-        int n = citations.length;
-        int hind = 0;
-        for(int i=1;i<=n;i++){
-             int pcount = 0;
-             for(int j=0;j<citations.length;j++){
-                  if(citations[j]- i >= 0) pcount++;
-             }
-             if( i <= pcount){
-                 hind = Math.max(hind,i);
-             }
+        int papers = citations.length;
+        int[] citationBuckets = new int[papers + 1];
+
+        for (int citation : citations) {
+            citationBuckets[Math.min(citation, papers)]++;
         }
-        return hind;
+
+        int cumulativePapers = 0;
+        for (int hIndex = papers; hIndex >= 0; hIndex--) {
+            cumulativePapers += citationBuckets[hIndex];
+            if (cumulativePapers >= hIndex) {
+                return hIndex;
+            }
+        }
+        return 0;        
     }
 }
