@@ -22,6 +22,7 @@ My solutions for leet code problems
 | [0189-rotate-array](https://github.com/MichelJenishDev/LeetcodeProblems/tree/master/0189-rotate-array) |
 | [0219-contains-duplicate-ii](https://github.com/MichelJenishDev/LeetcodeProblems/tree/master/0219-contains-duplicate-ii) |
 | [0274-h-index](https://github.com/MichelJenishDev/LeetcodeProblems/tree/master/0274-h-index) |
+| [0380-insert-delete-getrandom-o1](https://github.com/MichelJenishDev/LeetcodeProblems/tree/master/0380-insert-delete-getrandom-o1) |
 | [0560-subarray-sum-equals-k](https://github.com/MichelJenishDev/LeetcodeProblems/tree/master/0560-subarray-sum-equals-k) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/MichelJenishDev/LeetcodeProblems/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1652-defuse-the-bomb](https://github.com/MichelJenishDev/LeetcodeProblems/tree/master/1652-defuse-the-bomb) |
@@ -38,6 +39,7 @@ My solutions for leet code problems
 | [0160-intersection-of-two-linked-lists](https://github.com/MichelJenishDev/LeetcodeProblems/tree/master/0160-intersection-of-two-linked-lists) |
 | [0169-majority-element](https://github.com/MichelJenishDev/LeetcodeProblems/tree/master/0169-majority-element) |
 | [0219-contains-duplicate-ii](https://github.com/MichelJenishDev/LeetcodeProblems/tree/master/0219-contains-duplicate-ii) |
+| [0380-insert-delete-getrandom-o1](https://github.com/MichelJenishDev/LeetcodeProblems/tree/master/0380-insert-delete-getrandom-o1) |
 | [0560-subarray-sum-equals-k](https://github.com/MichelJenishDev/LeetcodeProblems/tree/master/0560-subarray-sum-equals-k) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/MichelJenishDev/LeetcodeProblems/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Sliding Window
@@ -165,6 +167,7 @@ My solutions for leet code problems
 | ------- |
 | [0002-add-two-numbers](https://github.com/MichelJenishDev/LeetcodeProblems/tree/master/0002-add-two-numbers) |
 | [0189-rotate-array](https://github.com/MichelJenishDev/LeetcodeProblems/tree/master/0189-rotate-array) |
+| [0380-insert-delete-getrandom-o1](https://github.com/MichelJenishDev/LeetcodeProblems/tree/master/0380-insert-delete-getrandom-o1) |
 | [0441-arranging-coins](https://github.com/MichelJenishDev/LeetcodeProblems/tree/master/0441-arranging-coins) |
 ## Heap (Priority Queue)
 |  |
@@ -294,4 +297,12 @@ My solutions for leet code problems
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/MichelJenishDev/LeetcodeProblems/tree/master/0020-valid-parentheses) |
+## Design
+|  |
+| ------- |
+| [0380-insert-delete-getrandom-o1](https://github.com/MichelJenishDev/LeetcodeProblems/tree/master/0380-insert-delete-getrandom-o1) |
+## Randomized
+|  |
+| ------- |
+| [0380-insert-delete-getrandom-o1](https://github.com/MichelJenishDev/LeetcodeProblems/tree/master/0380-insert-delete-getrandom-o1) |
 <!---LeetCode Topics End-->
