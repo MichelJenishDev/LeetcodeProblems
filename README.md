@@ -21,6 +21,7 @@ My solutions for leet code problems
 | [0169-majority-element](https://github.com/MichelJenishDev/LeetcodeProblems/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/MichelJenishDev/LeetcodeProblems/tree/master/0189-rotate-array) |
 | [0219-contains-duplicate-ii](https://github.com/MichelJenishDev/LeetcodeProblems/tree/master/0219-contains-duplicate-ii) |
+| [0238-product-of-array-except-self](https://github.com/MichelJenishDev/LeetcodeProblems/tree/master/0238-product-of-array-except-self) |
 | [0274-h-index](https://github.com/MichelJenishDev/LeetcodeProblems/tree/master/0274-h-index) |
 | [0380-insert-delete-getrandom-o1](https://github.com/MichelJenishDev/LeetcodeProblems/tree/master/0380-insert-delete-getrandom-o1) |
 | [0560-subarray-sum-equals-k](https://github.com/MichelJenishDev/LeetcodeProblems/tree/master/0560-subarray-sum-equals-k) |
@@ -80,6 +81,7 @@ My solutions for leet code problems
 ## Prefix Sum
 |  |
 | ------- |
+| [0238-product-of-array-except-self](https://github.com/MichelJenishDev/LeetcodeProblems/tree/master/0238-product-of-array-except-self) |
 | [0560-subarray-sum-equals-k](https://github.com/MichelJenishDev/LeetcodeProblems/tree/master/0560-subarray-sum-equals-k) |
 ## Trie
 |  |
