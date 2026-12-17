@@ -26,6 +26,7 @@ My solutions for leet code problems
 | [0380-insert-delete-getrandom-o1](https://github.com/MichelJenishDev/LeetcodeProblems/tree/master/0380-insert-delete-getrandom-o1) |
 | [0560-subarray-sum-equals-k](https://github.com/MichelJenishDev/LeetcodeProblems/tree/master/0560-subarray-sum-equals-k) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/MichelJenishDev/LeetcodeProblems/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [1470-shuffle-the-array](https://github.com/MichelJenishDev/LeetcodeProblems/tree/master/1470-shuffle-the-array) |
 | [1652-defuse-the-bomb](https://github.com/MichelJenishDev/LeetcodeProblems/tree/master/1652-defuse-the-bomb) |
 | [1929-concatenation-of-array](https://github.com/MichelJenishDev/LeetcodeProblems/tree/master/1929-concatenation-of-array) |
 ## Hash Table
